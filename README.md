@@ -4,9 +4,16 @@ Struktura:
 	Svaki projekat treba da ima svoj zaseban folder u repou
 
 ## Motion board
-	Ploča za upravljanje pogonom i skupljanje odometrijskih podataka.
-	Implemenitra kolo za CAN komunikaciju.
+Ploča za upravljanje pogonom i skupljanje odometrijskih podataka.
+Implemenitra kolo za CAN komunikaciju.
+<img width="566" height="809" alt="Screenshot_20261209_202416" src="https://github.com/user-attachments/assets/19b9a1ac-e7cf-4a60-8de1-22404af6bfce" />
+
+
 ## Actuator board
-	Ploča za upravljanje mehanizmom i skupljanje podataka sa senzora.
-	Projektovana je kao shield za Arduino koji omogućava kontrolu vakumskih pumpi, servo i step motora. 
-	Ploča ima priključke za različite napone zbog različitih potreba za sve akutatore kojima treba da upravlja.
+Ploča za upravljanje mehanizmom i skupljanje podataka sa senzora.
+Projektovana je kao shield za Arduino koji omogućava kontrolu vakumskih pumpi, servo i step motora. 
+Ploča ima priključke za različite napone zbog različitih potreba za sve akutatore kojima treba da upravlja.
+<p float="left">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/e444ee17-0e42-4b4f-a9e7-37a20c21f7f9" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/a55ce02c-1cfa-4373-b817-a938d110b1ea" />
+</p>
